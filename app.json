@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Kalkulator HPP UMKM",
+    "slug": "kalkulator-hpp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a237e"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1a237e"
+      },
+      "package": "com.acoba14134.kalkulatorhpp",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3abb6ed6-a350-4a5a-b664-a6f3d66579ec"
+      }
+    }
+  }
+}
